@@ -45,6 +45,6 @@ An end-to-end customer retention and churn risk investigation of **7,043 IBM Tel
 ---
 
 ## Deliverables Included
-- [`telco_churn_analysis.ipynb`](telco_churn_analysis.ipynb) — Data quality audit, tenure cohort engineering, Logistic Regression churn probability scoring, and 300 DPI visual exports.
-- [`Telco_Churn_Retention_Dashboard.pbix`](Telco_Churn_Retention_Dashboard.pbix) — Interactive 5-zone Power BI dashboard with custom DAX measures and conditional retention heatmap.
-- [`Telco_Churn_Report.pdf`](Telco_Churn_Report.pdf) — Exported executive PDF report.
+- [`03_Telco_Churn_Analysis.ipynb`](03_Telco_Churn_Analysis.ipynb) — Data quality audit, tenure cohort engineering, Logistic Regression churn probability scoring, and 300 DPI visual exports.
+- [`03_Telco_Churn_Analysis.pbix`](03_Telco_Churn_Analysis.pbix) — Interactive 5-zone Power BI dashboard with custom DAX measures and conditional retention heatmap.
+- [`03_Telco_Churn_Analysis.pdf`](03_Telco_Churn_Analysis.pdf) — Exported executive PDF report.
