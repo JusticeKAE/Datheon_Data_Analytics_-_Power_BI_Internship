@@ -84,7 +84,7 @@ Analyzed **7,043 IBM Telco subscribers** (`1,869` churned; **\$1.67M** annualize
 
 ![Task 03 - Telco Customer Churn & Cohort Retention Dashboard](03_Telco_Churn_Cohort_Analysis/telco_dashboard_preview.png)
 
-👉 [**Read Full Task 03 Documentation →**](./03_Telco_Customer_Churn/README.md)
+👉 [**Read Full Task 03 Documentation →**](./03_Telco_Churn_Cohort_Analysis/README.md)
 
 ---
 
