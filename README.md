@@ -82,7 +82,7 @@ Normalized **4-table Star Schema** (`Fact_Orders`, `Dim_Date`, `Dim_Customer`, `
 ### Task 03: Telecom Customer Churn & Cohort Retention Analysis (Python & Power BI)
 Analyzed **7,043 IBM Telco subscribers** (`1,869` churned; **\$1.67M** annualized MRR loss) combining Logistic Regression churn probability scoring and cohort retention heatmaps in Python with an interactive 5-zone Power BI dashboard.
 
-![Task 03 - Telco Customer Churn & Cohort Retention Dashboard](03_Telco_Customer_Churn/telco_dashboard_preview.png)
+![Task 03 - Telco Customer Churn & Cohort Retention Dashboard](03_Telco_Churn_Cohort_Analysis/telco_dashboard_preview.png)
 
 👉 [**Read Full Task 03 Documentation →**](./03_Telco_Customer_Churn/README.md)
 
